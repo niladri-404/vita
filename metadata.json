@@ -1,0 +1,8 @@
+{
+  "name": "VitaSync: Smart Hospital Management",
+  "description": "A framework-free, high-performance role-based hospital management system.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
